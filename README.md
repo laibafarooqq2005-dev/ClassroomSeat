@@ -110,3 +110,9 @@ The project includes unit tests for:
 ## Author
 
 Developed as an Object-Oriented Programming and Software Testing project using Java Swing.
+
+
+<img width="595" height="442" alt="image" src="https://github.com/user-attachments/assets/6d001ba1-54e7-4333-891d-d1f390d430ef" />
+
+<img width="811" height="346" alt="image" src="https://github.com/user-attachments/assets/b16a3f2b-cc19-4805-aef4-b4f0f7cfcbbd" />
+
